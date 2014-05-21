@@ -1,6 +1,22 @@
 Topsoil
 =======
 
+System Requirements
+-------------------
+
+Topsoil will run on Windows (x86 and x64), Linux (x86 and x64), and Mac (x64 only). Topsoil requires the latest version of Java, the installer for which can be found [here](http://www.java.com).
+
+Installation
+------------
+
+To install Topsoil, download the latest JAR file from the
+[releases page](https://github.com/CIRDLES/topsoil/releases).
+
+Running Topsoil
+---------------
+
+To run Topsoil, simply double click on the JAR file.
+
 A Simple Tutorial
 -----------------
 
