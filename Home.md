@@ -13,6 +13,12 @@ only in older versions of Excel.
 If you are interested in learning more about Topsoil, please contact
 [Jim Bowring](mailto://bowringj@cofc.edu).
 
+To cite Topsoil, please provide a footnote or acknowledgement as follows:
+
+J.F. Bowring, PI CIRDLES.org Open Source Development Team. Topsoil - A community driven replacement for ISOPLOT. Apache License, Version 2.0. https://github.com/CIRDLES/topsoil.
+
+We have an article in production that will become the official citable reference, stay tuned.
+
 System Requirements
 -------------------
 
