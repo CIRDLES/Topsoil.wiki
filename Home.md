@@ -45,7 +45,7 @@ Before starting, please install Topsoil.
 
 After opening Topsoil, we first need to import some data. Copy the table below by first highlighting the text. Then, click on the Topsoil data table and paste it in by using the paste shortcut (control-v on Windows or command-v on Mac).
 
- 207Pb*/235U | ±1&sigma; (%) | 206Pb*/238U | ±1&sigma; (%) | unct corr
+ 207Pb*/235U | ±2&sigma; (%) | 206Pb*/238U | ±2&sigma; (%) | unct corr
 ----------------|-------|----------------|-------|----------
 29.165688743 | 1.519417676 | 0.712165893 | 1.395116767 | 0.918191745
 29.031535970 | 1.799945600 | 0.714916493 | 1.647075269 | 0.915069472
