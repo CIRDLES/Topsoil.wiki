@@ -19,6 +19,10 @@ J.F. Bowring, PI CIRDLES.org Open Source Development Team. Topsoil - A community
 
 We have an article in production that will become the official citable reference, stay tuned.
 
+License
+-------
+[Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+
 System Requirements
 -------------------
 
