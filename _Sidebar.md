@@ -1,7 +1,0 @@
-* [System Requirements](https://github.com/CIRDLES/topsoil/wiki#system-requirements)
-* [History](https://github.com/CIRDLES/topsoil/wiki/History)
-* [Installation](https://github.com/CIRDLES/topsoil/wiki#installation)
-* [Running Topsoil](https://github.com/CIRDLES/topsoil/wiki#running-topsoil)
-* [Importing Data](https://github.com/CIRDLES/topsoil/wiki#importing-data)
-* [Creating Charts](https://github.com/CIRDLES/topsoil/wiki#creating-charts)
-* [Moving Around](https://github.com/CIRDLES/topsoil/wiki#moving-around)
