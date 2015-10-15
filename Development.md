@@ -62,7 +62,7 @@ cd Topsoil
 Execute the following command in a terminal:
 
 ``` bash
-gradle clean build busterTest
+gradle check
 ```
 
 If the command runs without errors, you should be set up correctly.
