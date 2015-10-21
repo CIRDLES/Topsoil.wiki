@@ -6,7 +6,7 @@ Windows
 
 As the Gradle task `busterTest` does not work under Windows, we recommend that
 contributors using Windows install Ubuntu on a virtual machine and use the
-instructions below. Furthermore, Windows users will need to have git installed 
+instructions below. Furthermore, Windows users will need to have Git installed 
 on their machines in order to build the Topsoil project.
 
 Ubuntu
