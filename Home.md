@@ -27,7 +27,7 @@ License
 System Requirements
 -------------------
 
-Topsoil will run on Windows (x86 and x64), Linux (x86 and x64), and Mac (x64 only). Topsoil requires the latest version of Java (8u20 or higher), the installer for which can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+Topsoil will run on Windows (x86 and x64), Linux (x86 and x64), and Mac (x64 only). Topsoil requires the latest version of Java (8u131 or higher), the installer for which can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
 Installation
 ------------
@@ -40,21 +40,10 @@ Running Topsoil
 
 To run Topsoil, simply double click on the JAR file.
 
-Importing Data
---------------
+Sample Data
+-----------
 
-The easiest way to import data into Topsoil is to copy and paste it into the data table. First, select and copy the data in Excel that you want to import. The selected data must contiguous (although omissions are allowed) and have no more than one row of headers.
-
-The data may then be pasted into Topsoil either by using the paste shortcut (Ctrl-p or ⌘-p on Mac) or by pressing the paste button in the center of the empty table.
-
-A Simple Tutorial
------------------
-
-To get started using Topsoil, let's walk through a simple use case that demonstrates the application's basic functionality.
-
-Before starting, please install Topsoil.
-
-After opening Topsoil, we first need to import some data. Copy one of the tables below by first highlighting the text. Then, click on the Topsoil data table and paste it in by using the paste shortcut (control-v on Windows or command-v on Mac). Confirm in the dialog that the data does have headers.
+Below are two sets of sample data which maybe copied and imported into Topsoil via Data Table > Import Data Table > Import From Clipboard. For a more detailed explanation on importing data into Topsoil, as well as a simple tutorial on Topsoil's usage, see [the Topsoil project page of the CIRDLES website](http://cirdles.org/projects/topsoil/).
 
 Uranium-Lead:
 
@@ -107,7 +96,3 @@ Uranium-Thorium (explicit rho values):
  0.800439225 | 1.113992263 | 0.003009748 | 0.003583907 | 0.0
  0.803930031 | 1.11817297  | 0.002447054 | 0.00376547  | 0.0
  0.763039792 | 1.107123872 | 0.003881829 | 0.007757655 | 0.0
-
-Now that we have data, let's make it into a new chart. To do this, first click the "error ellipse chart" item in the "Charts" menu. A dialog should now appear asking you to choose the columns that correspond to each of the variables. For this example, Topsoil's default selection is correct, so ensure that the x- and y-errors are identified as 1σ and percentages (or else choose the correct options from the drop down menus) and press "Create chart".
-
-Congratulations! You have successfully created your first chart with Topsoil!
