@@ -43,7 +43,7 @@ To run Topsoil, simply double click on the JAR file.
 Building from Source Code
 -------------------------
 
-Once you have the source code, navigate to the root directory in a terminal and execute the command './gradlew build'. This will build the required resources. After that, you can create a JAR file by running './gradlew jarWithDependencies'. The resulting JAR file will be in Topsoil/app/build/libs with the name 'topsoil-[version].jar'.
+Once you have the source code, navigate to the root directory in a terminal and execute the command `./gradlew build`. This will build the required resources. After that, you can create a JAR file by running `./gradlew jarWithDependencies`. The resulting JAR file will be in Topsoil/app/build/libs with the name `topsoil-[version].jar`.
 
 Sample Data
 -----------
