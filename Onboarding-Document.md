@@ -40,6 +40,12 @@ Topsoil uses Gradle as a build tool. The main class of Topsoil is located in Top
           * How to build gradle projects from terminal? (generic commands)
                * `gradle` To see what version we have installed 
                * `gradle clean build` To build out your gradle project         
+     * [Download & Install SceneBuilder Plugin](https://docs.oracle.com/javafx/scenebuilder/1/installation_1-1/jsbpub-installation_1-1.htm)
+     * [Scene Builder Installation Tutorial](https://www.youtube.com/watch?v=dQSTffLSSZY)
+     * Open the Topsoil Project
+               * File > Open > Topsoil (go to the location where Topsoil is cloned on your computer
+               * This is what your screen should look like <img width="729" alt="Screen Shot 2019-11-06 at 2 57 12 PM" src="https://user-images.githubusercontent.com/20115134/68332997-bab13180-00a5-11ea-932d-2ead3188a887.png">
+
 
 
 
