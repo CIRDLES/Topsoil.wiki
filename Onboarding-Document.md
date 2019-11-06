@@ -14,7 +14,8 @@ There are a few different ways to display and utilize the topsoil repository on 
 Topsoil uses Gradle as a build tool. The main class of Topsoil is located in Topsoil/app/src/main/java/org/cirdles/topsoil/app/ and is called MainWindow.java.
 
 1. Terminal (classic)
-     * s
+     * Once you have the source code, navigate to the root directory in a terminal and execute the command
+`./gradlew build` This will import the required resources and build Topsoil. 
 
 
 
