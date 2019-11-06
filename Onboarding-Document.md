@@ -38,8 +38,8 @@ Topsoil uses Gradle as a build tool. The main class of Topsoil is located in Top
           * Why do we use it?
                * Gradle models its builds as Directed Acyclic Graphs (DAGs) of tasks (units of work). What this means is that a build essentially configures a set of tasks and wires them together — based on their dependencies — to create that DAG. Once the task graph has been created, Gradle determines which tasks need to be run in which order and then proceeds to execute them. (gradle.org)
           * How to build gradle projects from terminal? (generic commands)
-               * 'gradle' To see what version we have installed 
-               * 'gradle clean build' To build out your gradle project         
+               * `gradle` To see what version we have installed 
+               * `gradle clean build` To build out your gradle project         
 
 
 
