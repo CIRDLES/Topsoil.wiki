@@ -15,7 +15,10 @@ Topsoil uses Gradle as a build tool. The main class of Topsoil is located in Top
 
 1. Terminal (classic)
      * Once you have the source code, navigate to the root directory in a terminal and execute the command
-`./gradlew build` This will import the required resources and build Topsoil. 
+`./gradlew build`. This will import the required resources and build Topsoil. 
+     * After that, you can create a JAR file by running `./gradlew jarWithDependencies`.
+
+          Here is what my terminal looks like:
 
 
 
