@@ -26,9 +26,23 @@ Topsoil uses Gradle as a build tool. The main class of Topsoil is located in Top
 
      * Open jar file by double-clicking or typing “ java -jar topsoil-[version].jar” into the command line
 
+2. NetBeans
+     * Download [Netbeans](https://netbeans.apache.org/download/index.html) (Version 8.2)
+          * What is it?
+               * “NetBeans IDE lets you quickly and easily develop Java desktop, mobile, and web applications, as well as HTML5 applications with HTML, JavaScript, and CSS. The IDE also provides a great set of tools for PHP and C/C++ developers. It is free and open-source and has a large community of users and developers around the world.”
+
+     * [Instructions on Installing NetBeans](https://netbeans.org/community/releases/82/install.html)
+     * [Download & Install Gradle Plugin](http://plugins.netbeans.org/plugin/44510/gradle-support) (Make sure it is for Netbeans 8.2)
+          * What is it?
+               * open-source build automation tool that is designed to be flexible enough to build almost any type of software (gradle.org)
+          * Why do we use it?
+               * Gradle models its builds as Directed Acyclic Graphs (DAGs) of tasks (units of work). What this means is that a build essentially configures a set of tasks and wires them together — based on their dependencies — to create that DAG. Once the task graph has been created, Gradle determines which tasks need to be run in which order and then proceeds to execute them. (gradle.org)
+          * How to build gradle projects from terminal? (generic commands)
+               * 'gradle' To see what version we have installed 
+               * 'gradle clean build' To build out your gradle project         
 
 
-          
+
 
 
 
