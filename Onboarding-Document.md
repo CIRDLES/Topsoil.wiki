@@ -19,6 +19,11 @@ Topsoil uses Gradle as a build tool. The main class of Topsoil is located in Top
      * After that, you can create a JAR file by running `./gradlew jarWithDependencies`.
 
           Here is what my terminal looks like:<img width="484" alt="Screen Shot 2019-11-06 at 2 44 48 PM" src="https://user-images.githubusercontent.com/20115134/68332024-07940880-00a4-11ea-941e-488fefbe3014.png">
+     * The resulting JAR file will be in Topsoil/app/build/libs with the name topsoil-[version].jar. (Typically the largest one)<img width="1156" alt="Screen Shot 2019-11-06 at 2 46 51 PM" src="https://user-images.githubusercontent.com/20115134/68332172-4de96780-00a4-11ea-844b-6be060779b38.png">
+
+
+
+          
 
 
 
