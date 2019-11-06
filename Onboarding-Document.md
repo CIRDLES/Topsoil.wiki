@@ -18,7 +18,7 @@ Topsoil uses Gradle as a build tool. The main class of Topsoil is located in Top
 `./gradlew build`. This will import the required resources and build Topsoil. 
      * After that, you can create a JAR file by running `./gradlew jarWithDependencies`.
 
-          Here is what my terminal looks like:<img width="484" alt="Screen Shot 2019-11-06 at 2 44 48 PM" src="https://user-images.githubusercontent.com/20115134/68332024-07940880-00a4-11ea-941e-488fefbe3014.png">
+          Here is what my terminal looks like:<img width="1393" alt="Screen Shot 2019-11-06 at 3 46 04 PM" src="https://user-images.githubusercontent.com/20115134/68336535-9dcc2c80-00ac-11ea-894f-fa80519a4550.png">
 
      * Download your [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (this might require account creation, but it is complimentary)
 
