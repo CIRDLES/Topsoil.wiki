@@ -1,4 +1,3 @@
-# Topsoil's Visual Navigation Guide
 ## Topsoil
 ![Topsoil Big Picture View-3](https://user-images.githubusercontent.com/20115134/68333406-77a38e00-00a6-11ea-9e6e-1507eda58eb4.png)
 ## TopsoilApp
