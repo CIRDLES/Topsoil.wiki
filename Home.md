@@ -48,7 +48,7 @@ Once you have the source code, navigate to the root directory in a terminal and 
 Sample Data
 -----------
 
-Below are two sets of sample data which may be copied and imported into Topsoil via Data Table > Import Data Table > Import From Clipboard. For a more detailed explanation of importing data into Topsoil, as well as a simple tutorial on Topsoil's usage, see [the Topsoil project page of the CIRDLES website](http://cirdles.org/projects/topsoil/). The general format of a data table file is a column for the data, uncertainty (if exists), and corr coef (if an x and y or more exist).
+Below are two sets of sample data which may be copied and imported into Topsoil via Data Table > Import Data Table > Import From Clipboard. For a more detailed explanation of importing data into Topsoil, as well as a simple tutorial on Topsoil's usage, see [the Topsoil project page of the CIRDLES website](http://cirdles.org/projects/topsoil/). The general format of a data table file would be a column for the data, uncertainty (if exists), and corr coef (if an x and y or more exist).
  
 
 Uranium-Lead:
