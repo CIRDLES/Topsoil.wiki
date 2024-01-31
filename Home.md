@@ -27,7 +27,7 @@ License
 System Requirements
 -------------------
 
-Topsoil will run on Windows (x86 and x64), Linux (x86 and x64), and Mac (x64 only). Topsoil requires the latest version of Java (8u131 or higher), the installer for which can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+Topsoil will run on Windows (x86 and x64), Linux (x86 and x64), and Mac (x64 only). Topsoil requires the latest version of Java (8u131 or higher), the installer for which can be found [here](https://bell-sw.com/pages/downloads/#jdk-17-lts).
 
 Installation
 ------------
